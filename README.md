@@ -47,7 +47,7 @@ Result: **ARM64 host → ARM64 guest → ARM64 containers**, all consistent.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/remo7777/alpine-vm.git && cd alpine-vm
+git clone https://github.com/GitMAGI/alpine-vm-qemu.git && cd alpine-vm-qemu
 ```
 
 ### 2. Start the installation
@@ -87,7 +87,7 @@ poweroff
 Open a **new Termux session** and run:
 
 ```bash
-cd alpine-vm
+cd alpine-vm-qemu
 bash start_alpine.sh
 ```
 
